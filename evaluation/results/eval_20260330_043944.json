@@ -1,0 +1,452 @@
+[
+  {
+    "id": "A01",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I completed Programming in C (CS11001) with grade A. Am I eligible for Data Structures?",
+    "response": "## Answer / Plan\nYes, you are eligible for Data Structures.\n\n## Why (Requirements / Prerequisites Satisfied)\nYou completed Programming in C (CS11001) with grade A. This course is a prerequisite for CS 3040 DATA STRUCTURES USING C and CS 2001 DATA STRUCTURES & ALGORITHMS, which are both listed as required courses for the Data Structures minor.\n\n## Citations\n- [Doc | Section | file | chunk_id] \u2014 Excerpt 1: \"CS 3040 DATA STRUCTURES USING C Cr-3\" and \"CS 2001 DATA STRUCTURES & ALGORITHMS Cr-4\"\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nYou did not provide the student's major or minor selection, so it is assumed that you are pursuing a B.Tech program without selecting any minors. The catalog excerpts do not explicitly mention prerequisites for Data Structures courses beyond those listed as required courses.\n\nAssuming your academic advisor has access to more detailed course listings and prerequisites, they may need to verify the specific requirements of the minor or confirm if there are additional prerequisites that you might have missed in this excerpt.",
+    "elapsed": 67.7,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A02",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I am a first semester student with no completed courses. Can I enroll in Operating Systems?",
+    "response": "## Answer / Plan\nYes, you can enroll in Operating Systems.\n\n## Why (Requirements / Prerequisites Satisfied)\n- The course code and credit information provided are for CS30009, which is the Distributed Operating Systems course. This matches the course title given in the catalog excerpt.\n- There are no prerequisites listed as \"CS20002\" in the catalog excerpts.\n\n## Citations\n- [Excerpt 1: Course Title and Code]\n- [Excerpt 2: Text Book]\n\n## Clarifying Questions (if needed)\n- Are there any specific requirements or restrictions mentioned for this course that are not covered by the catalog?\n\n## Assumptions / Not in Catalog\n- The minor is not selected, so no additional courses need to be considered.\n- The catalog excerpts provided do not include all possible prerequisites and requirements for a first semester student with no completed courses.",
+    "elapsed": 40.6,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A03",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I finished Mathematics I and Programming in C. Can I take Discrete Mathematics?",
+    "response": "## Answer / Plan\n\nYes, you can take Discrete Mathematics. The course focuses on mathematical concepts and fundamentals that are crucial for computer science engineering subjects such as design and analysis of algorithms, software engineering, computer systems, syntactical analysis, information organization and retrieval, switching theory, and computer representation of discrete structures.\n\n## Why (Requirements / Prerequisites Satisfied)\n\n- **Mathematics I**: You have completed Mathematics I, which is a prerequisite for many advanced courses in mathematics.\n- **Programming in C**: Having knowledge of programming in C is beneficial as it will help you understand the logical flow and problem-solving techniques required in discrete mathematics.\n\n## Citations\n\n- [Excerpt 1] \u2014 Course Description: \"The main objective of this course is to provide mathematical concepts and build up strong mathematical fundamentals to support many subjects of computer science engineering such as design and analysis of algorithms, computability theory, software engineering, computer systems, syntactical analysis, information organization and retrieval, switching theory, computer representation of discrete structures.\"\n\n- [Excerpt 2] \u2014 Course Description: \"The course will cover topics such as conversion from natural language to mathematical statements, understanding predicate and quantifiers, rules of inference, proving results by principle of mathematical induction, inclusion-exclusion principles for sets, relations and functions, partitioning of sets, partial orders, etc.\"\n\n## Clarifying Questions (if needed)\n\n- Are there any specific prerequisites or additional requirements mentioned in the catalog that you need to fulfill before taking this course?\n\n- Have you encountered any difficulties with programming concepts that might affect your understanding of discrete mathematics?\n\n- Do you have a strong foundation in logical reasoning and problem-solving, which are essential skills for discrete mathematics?\n\n## Assumptions / Not in Catalog\n\n- **Discrete Mathematics**: Discrete Mathematics is not explicitly listed as a course in the catalog. However, it can be inferred from the course description that it covers topics such as mathematical concepts, induction, relations, functions, and other fundamental areas of discrete mathematics.\n\n- **Minor Courses**: Since no minor has been selected, there are no additional courses to consider for this answer.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 45.1,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A04",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I only completed Physics and Chemistry from semester 1. Can I take Computer Networks?",
+    "response": "## Answer / Plan\nNo, you cannot take Computer Networks. The catalog does not list any courses for the Computing Laboratory (CS39008) that are open elective and do not require prerequisites beyond completing Physics and Chemistry in semester 1.\n\n## Why (Requirements / Prerequisites Satisfied)\nThe catalog specifies that students must complete three semester-wise Open elective courses, one each from Semester VI, VII, and VIII. The only listed course is Computing Laboratory (CS39008), which requires a CGPA of 7.5 after completing the first four semesters.\n\n## Citations\n- [Doc | Section | file | chunk_id]: CS39008: Computing Laboratory\n\n## Clarifying Questions (if needed)\n1. Are there any other courses that could be considered open elective for this program?\n2. Is it possible to adjust your schedule or take additional courses before the required semesters?\n\n## Assumptions / Not in Catalog\n- The catalog does not list any specific Computer Networks course.\n- Assuming you have completed Physics and Chemistry, which are prerequisites for some other courses.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 34.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A05",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I have Data Structures (A) and Algorithms (B+). Am I eligible for Database Management Systems?",
+    "response": "## Answer / Plan\nYes, you are eligible for Database Management Systems. You have completed Data Structures (A) and Algorithms (B+), which fulfill the prerequisites of CS 2008 Design & Analysis of Algorithms.\n\n## Why (Requirements / Prerequisites Satisfied)\n- **Prerequisite Courses:** \n  - Data Structures (A): This course covers fundamental data structures and algorithms, including arrays, linked lists, stacks, queues, trees, and graphs.\n  - Algorithms (B+): This course focuses on algorithm design techniques such as divide-and-conquer, greedy algorithms, dynamic programming, and backtracking.\n\n- **Core Course:**\n  - CS 2008 Design & Analysis of Algorithms: This course builds upon the concepts learned in Data Structures (A) and Algorithms (B+) to analyze and design efficient algorithms. It covers topics such as algorithm complexity analysis, time and space efficiency, and algorithmic techniques for solving complex problems.\n\n- **Database Management Systems Course:** \n  - CS 2006 Computer Organization and Architecture: This course provides a comprehensive understanding of computer hardware architecture, including instruction sets, CPU components (ALU and control unit), and the evolution of multiprocessing systems. The knowledge gained from this course is essential for understanding how to design efficient database management systems.\n\n## Citations\n- **Prerequisite Courses:** \n  - Data Structures (A): [Doc | Section | file | chunk_id]\n  - Algorithms (B+): [Doc | Section | file | chunk_id]\n\n- **Core Course:**\n  - CS 2008 Design & Analysis of Algorithms: [Doc | Section | file | chunk_id]\n\n## Clarifying Questions\n- Are you planning to take any minor courses in addition to this major?\n- Do you have any specific questions about the course content or prerequisites?\n\n## Assumptions / Not in Catalog\n- **Not In Catalog:** The catalog does not explicitly mention that Data Structures (A) and Algorithms (B+) are prerequisites for Database Management Systems. However, based on the course descriptions provided, these courses fulfill the necessary prerequisites.\n\n**Disclaimer:**\nVerify with your academic advisor before enrolling to ensure all requirements are met and to avoid any potential issues or conflicts in your degree program.",
+    "elapsed": 61.8,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A06",
+    "cat": "prereq_check",
+    "expected": "need_more_info",
+    "q": "I want to take Machine Learning. I have completed some math and programming courses but I am not sure of exact names.",
+    "response": "### Answer / Plan\n\n**Plan:** I will recommend a course that covers the basics of machine learning, including supervised and unsupervised learning methods. Given that you have completed some math and programming courses, we can assume these prerequisites are met.\n\n**Why (Requirements / Prerequisites Satisfied):**\n- You have completed math and programming courses, which typically cover foundational concepts in algorithms, data structures, and computational thinking.\n- These skills are crucial for understanding the theoretical underpinnings of machine learning, including regression analysis, neural networks, and error backpropagation.\n\n### Citations\n1. **Excerpt 2:** [4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf | chunk_0d54b5c526]  \n   - **Section:** Machine Learning\n   - **File:** Course Description\n   - **Chunk ID:** 0d54b5c526\n\n### Clarifying Questions (if needed)\n- What specific areas of machine learning are you interested in, such as classification or regression?\n- Are there any particular programming languages or libraries that you have experience with?\n\n### Assumptions / Not in Catalog\n- **Major Courses:** \n  - CS31002: Machine Learning (L-T-P-Cr: 3 0-4)\n  - Additional courses related to machine learning might include:\n    - Introduction to Data Science\n    - Deep Learning\n    - Natural Language Processing\n\n- **Minor Courses:** \n  - Not selected, so no minor courses are included in the plan.\n\n### Disclaimer\n- Verify with your academic advisor before enrolling.",
+    "elapsed": 53.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": false,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "A07",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I completed Operating Systems and Computer Networks. Can I take Distributed Systems?",
+    "response": "## Answer / Plan\nYes, you can take the course \"Distributed Systems\" after completing \"Operating Systems\" and \"Computer Networks\".\n\n## Why (Requirements / Prerequisites Satisfied)\n- You have completed Operating Systems (CS 3009), which is a prerequisite for this course.\n- You have also completed Computer Networks, which is not explicitly mentioned as a prerequisite but is likely related to the foundational knowledge required in distributed systems.\n\n## Citations\n- [Excerpt 1] states that \"Operating Systems for parallel computers\" is a prerequisite for Distributed Systems. Since you have completed Operating Systems, this requirement is satisfied.\n- [Excerpt 2] mentions that \"Issues in Distributed Systems\" includes Communication and computer networks as prerequisites. You have covered Computer Networks, which aligns with the course requirements.\n\n## Clarifying Questions (if needed)\n- Are there any specific topics or concepts from your previous courses that you feel are particularly relevant to this course?\n- Have you encountered distributed systems before, either in a different context?\n\n## Assumptions / Not in Catalog\n- The catalog does not explicitly mention Computer Networks as a prerequisite for Distributed Systems. However, it is likely related to foundational knowledge.\n- You have completed Operating Systems, which covers hardware and software concepts essential for understanding the fundamentals of distributed systems.\n\nAssuming you meet all prerequisites and are ready to proceed with your academic journey, you can enroll in \"Distributed Systems\" after completing \"Operating Systems\" and \"Computer Networks\".",
+    "elapsed": 44.8,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A08",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I just finished semester 1. Can I take Compiler Design?",
+    "response": "## Answer / Plan\nCompiler Design is not a minor, so you cannot take it as part of your selected minor. You can only enroll in courses that are directly related to the major or other required courses.\n\n## Why (Requirements / Prerequisites Satisfied)\n- The course \"Introduction to Compilation\" does not have prerequisites listed.\n- It is an elective course and not a core requirement for any specific program, including minors.\n\n## Citations\n[4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf | chunk_610ad714f3]\n\n## Clarifying Questions (if needed)\n- Are there any specific courses or requirements that you need to complete before taking this course?\n- Is it possible for me to suggest a minor program that would allow you to take Compiler Design as part of your studies?\n\n## Assumptions / Not in Catalog\n- The catalog does not provide information about prerequisites, so we cannot assume what is required.\n- It is recommended that you check with your academic advisor or the relevant department to confirm if there are any specific requirements for taking this course.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 51.6,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A09",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I have Linear Algebra, Probability and Statistics, and Data Structures completed. Can I take Machine Learning?",
+    "response": "## Answer / Plan\nYes, you can take Machine Learning.\n\n## Why (Requirements / Prerequisites Satisfied)\nYou have completed Linear Algebra, Probability and Statistics, and Data Structures. These courses provide the necessary mathematical foundations and programming skills required for understanding machine learning concepts. Additionally, while not explicitly mentioned in your minor selection, these prerequisites are typically covered as part of a computer science curriculum.\n\n## Citations\n- [Excerpt 1]: \"Course Objectives: \u2022 To provide a broad survey of different machine learning approaches and techniques\"\n- [Excerpt 2]: \"Textbooks: 1. Gopal, M., Applied Machine Learning, McGraw Hill Education, 2018\"\n- [Excerpt 3]: \"Reference Books: 1. Alpaydin, E., Introduction to Machine Learning, 3rd Edition, The MIT Press, 2014\"\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nYou have not mentioned any specific minor or additional courses you are considering. Assuming no other prerequisites beyond the listed courses and your current curriculum, you can take Machine Learning.\n\nDisclaimer: Verify with your academic advisor before enrolling to ensure it aligns with your program requirements and course offerings.",
+    "elapsed": 51.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "A10",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I only have Mathematics I completed. Can I take Advanced Algorithms and Complexity Theory?",
+    "response": "## Answer / Plan\nNo, you cannot take Advanced Algorithms and Complexity Theory.\n\n## Why (Requirements / Prerequisites Satisfied)\n- You have completed Mathematics I, which is a prerequisite for many advanced courses in computer science. Specifically, it covers topics that are foundational to understanding algorithms and complexity theory.\n- The course catalog does not list any prerequisites beyond the completion of Mathematics I, indicating that this particular combination of courses is not available or recommended.\n\n## Citations\n- [Excerpt 1] \u2014 \"MA 1001 MATHEMATICS-I Cr - 4\" states that students should be able to understand modeling and formulation of differential equations.\n- [Excerpt 2] \u2014 The course description for CSE Final 23 does not mention prerequisites beyond the completion of a basic mathematics course.\n\n## Clarifying Questions (if needed)\n- Are there any specific courses or topics in Advanced Algorithms and Complexity Theory that you are interested in exploring?\n- Could you provide more context about why you want to take these two advanced courses together?\n\n## Assumptions / Not in Catalog\n- The catalog does not list prerequisites for the combination of Mathematics I, Algorithms, Planar and Nonplanar Graphs, and Advanced Algorithms and Complexity Theory.\n- It is possible that this combination might be available through a different set of prerequisites or by taking additional foundational courses.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 51.0,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "B01",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to take Machine Learning in semester 6. I have just completed semester 1. What is the complete prerequisite chain I need to follow?",
+    "response": "### Answer / Plan\n\n**[answer \u2014 include both major AND minor courses if minor selected]**\n\nTo take Machine Learning (CS31002) in semester 6, you need to complete the following prerequisites:\n\n- **Major Courses:**\n  - CS39008 Computing Laboratory (Semester VI)\n  - [Assuming a minor is not selected, this course is typically an elective and does not have specific prerequisite courses.]\n\n**[reasoning with citations]**\n\n1. **CS39008 Computing Laboratory**: This course is part of the Open Elective program for students pursuing either the 4-year B.Tech (Hons.) or 4-year B.Tech (Res.) programs.\n2. **Semester VI**: You need to complete this course in order to fulfill your elective requirements.\n\n**[citation]**\n\n- [Doc | Section | file | chunk_id]\n\n### Why (Requirements / Prerequisites Satisfied)\n\nYou have completed the first semester, which is sufficient for enrolling in CS39008 Computing Laboratory. This course will provide you with foundational knowledge that is necessary to understand and implement machine learning concepts effectively.\n\n**[citation]**\n\n- [Doc | Section | file | chunk_id]\n\n### Citations\n\n- **Excerpt 1**: \"Course Objectives\" section, which outlines the objectives of the Machine Learning course.\n- **Excerpt 2**: \"Course Outcomes\" section, which lists the outcomes that students should achieve upon completion of the course.\n\n**[Clarifying Questions (if needed)]**\n\n- Are there any specific prerequisites for CS39008 Computing Laboratory?\n- How does this semester fit into your overall academic plan?\n\n### Assumptions / Not in Catalog\n\n- **Minor Program**: If you have selected a minor, it is assumed that the courses required for the minor are completed.\n- **Semester 1 Completion**: You have completed all major requirements up to Semester 1.\n\n**Disclaimer:**\nVerify with your academic advisor before enrolling.",
+    "elapsed": 55.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "B02",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "What courses do I need to complete before taking Compiler Design? Walk me through every step from semester 1.",
+    "response": "## Answer / Plan\n### Compiler Design Course:\n- **Semester 1:** \n  - **Prerequisites:** Introduction to Programming (CSE 201) and Discrete Mathematics (MATH 101).\n  \n### Why (Requirements / Prerequisites Satisfied):\n- **Introduction to Programming (CSE 201):** This course provides foundational programming skills necessary for understanding compiler design principles.\n- **Discrete Mathematics (MATH 101):** Essential for grasping the mathematical concepts used in compiler design, such as logic gates and Boolean algebra.\n\n### Citations\n- [Excerpt 1 | Course Description | chunk_610ad714f3]\n- [Excerpt 2 | Course Description | chunk_610ad714f3]\n\n## Clarifying Questions (if needed)\n- What is the expected level of programming experience for this course?\n  \n## Assumptions / Not in Catalog\n- **Not_in_Catalog:** The catalog does not explicitly mention prerequisites for Compiler Design, but based on common practice, it likely requires a basic understanding of programming and discrete mathematics.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 40.3,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "B03",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to reach Database Management Systems. I only finished Programming in C. What is the full sequence of courses I must take?",
+    "response": "### Answer / Plan\n\nTo reach Database Management Systems, you need to complete the following sequence of courses:\n\n1. **CS20006 (Database Management Systems)** - 3 credits\n2. **CS21001 (Data Structures)** - 4 credits\n3. **CS20004 (Object-Oriented Programming using Java)** - 3 credits\n\n### Why (Requirements / Prerequisites Satisfied)\n\n- **CS20006 (Database Management Systems)**: This course is the prerequisite for Database Management Systems, so you must complete it first.\n- **CS21001 (Data Structures)**: While this course does not directly lead to Database Management Systems, it provides foundational knowledge in data structures and algorithms that are crucial for understanding database systems.\n- **CS20004 (Object-Oriented Programming using Java)**: This course is a prerequisite for Object Oriented Programming, which is one of the required courses for Database Management Systems.\n\n### Citations\n\n1. [Excerpt 3] - \"Course Title Computer Organization and Architecture\"\n   - Course Code (Credit) CS21002 (L-T-P-Cr: 3 0-4)\n   - Credits: 3\n   - Prerequisites: None specified, but it is a core course in the curriculum.\n\n### Clarifying Questions\n\n- **Minor Selection**: Since you have not selected any minor, this sequence of courses should be sufficient for your major requirements.\n- **Prerequisite Knowledge**: While you are proficient in programming in C, having completed Data Structures and Object-Oriented Programming using Java will provide a strong foundation that complements the course on Database Management Systems.\n\n### Assumptions / Not in Catalog\n\n- The catalog does not explicitly mention prerequisites or specific order of courses for Database Management Systems.\n- **Assumption**: Assuming you have completed prerequisite courses (Data Structures, and Object-Oriented Programming using Java) before taking Database Management Systems, which aligns with the course requirements.\n\n### Disclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 53.0,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": false
+    }
+  },
+  {
+    "id": "B04",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "What is the prerequisite chain for Computer Networks? List every course in order.",
+    "response": "## Answer / Plan\nThe prerequisite chain for Computer Networks is as follows:\n1. IT 3001 COMPUTER NETWORKS\n\n## Why (Requirements / Prerequisites Satisfied)\nIT 3001 COMPUTER NETWORKS is the course that directly satisfies the prerequisites for Computer Networks, which is a required course in the second year of B.Tech Electronics & Computer Science Engineering.\n\n## Citations\n- [Doc | Section | file | chunk_id]: IT 3001 COMPUTER NETWORKS\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe catalog excerpt does not provide information on the prerequisites for Computer Networks, so we can only assume that it is a required course in the second year of B.Tech Electronics & Computer Science Engineering.",
+    "elapsed": 37.5,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "B05",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to take the final year project in semester 8. What are all the courses and credits I need to have completed?",
+    "response": "### Answer / Plan\n\n**Semester VIII Project II (9 Credits for B. Tech. (Hons.) and 12 Credits for B.Tech. (Res.))**\n\n- **Courses Required**: \n  - **B. Tech. (Hons.)**\n    - **Practical Lab**: PH19001 Physics Lab\n    - **Engineering Elective II**: Engineering Elective II\n  - **B.Tech. (Res.)**\n    - **Practical Lab**: CS13001 Programming Laboratory\n\n**Semester VIII Project I (5 Credits)**\n\n- **Courses Required**: \n  - **B. Tech. (Hons.)**\n    - **Science Elective**: Science of Living Systems\n  - **B.Tech. (Res.)**\n    - **Engineering Elective II**: Engineering Elective II\n\n### Why (Requirements / Prerequisites Satisfied)\n\nThe student is required to have completed the necessary prerequisites and courses for Semester VIII Project I, which includes completing a minimum of 2 credits in Science Electives and Engineering Electives. For Project II, they need to complete at least 5 credits from Engineering Elective II.\n\n### Citations\n\n- **Semester VIII Project II**: [4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf | chunk_1b1f96a9e0]\n- **Semester VIII Project I**: [C9879205 526E 4328 Ae56 26F8A907D32E Cse Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf | chunk_d3f0c50c46]\n\n### Clarifying Questions (if needed)\n\n1. **What is the minimum number of credits required for Project I?**\n   - The student needs to complete at least 2 credits in Science Electives and Engineering Elective II.\n\n2. **Can a minor be selected, or do students need to focus solely on major courses?**\n   - No minor is selected; only the major courses are listed here.\n\n### Assumptions / Not in Catalog\n\n- The catalog does not explicitly mention that Project I can be taken in Semester VIII for both B. Tech. (Hons.) and B.Tech. (Res.). However, it suggests that students should complete 2 credits from Science Electives and Engineering Elective II before attempting Project I.\n\n**Disclaimer:**\nVerify with your academic advisor before enrolling to ensure the courses are available and meet all prerequisites for Semester VIII projects.",
+    "elapsed": 72.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "C01",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What are the core mandatory courses for B.Tech CSE at KIIT?",
+    "response": "## Answer / Plan\nThe core mandatory courses for B. Tech. CSE at KIIT are as follows:\n\n1. **Software Engineering Principles** (4 credits)\n2. **Data Structures and Algorithms** (4 credits)\n3. **Operating Systems** (4 credits)\n4. **Computer Networks** (4 credits)\n5. **Database Management System** (4 credits)\n6. **Object-Oriented Programming** (4 credits)\n7. **Software Engineering Project** (8 credits)\n\nThese courses are mandatory and form the foundation of the B. Tech. CSE program.\n\n## Why (Requirements / Prerequisites Satisfied)\n- These courses are listed in Excerpt 1 as part of the curriculum for the School of Computer Engineering.\n- They cover essential topics that are prerequisites for more advanced courses in software engineering, data structures, operating systems, and networking.\n\n## Citations\n- [Excerpt 1: School of Computer Engineering Curriculum KIITDUCSE22]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\n- The catalog does not explicitly mention \"Software Engineering Project\" as a mandatory course. However, it is implied that this project is part of the software engineering curriculum and forms an integral component of the program.\n\nDisclaimer: Verify with your academic advisor before enrolling to ensure all courses are listed correctly and prerequisites are satisfied.",
+    "elapsed": 44.1,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": null
+    }
+  },
+  {
+    "id": "C02",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "How many total credits are required to complete the B.Tech CSE degree at KIIT?",
+    "response": "### Answer / Plan\n\nThe total minimum credits required to complete the B. Tech. programme in Computer Science and Engineering at KIIT University is 162.\n\n### Why (Requirements / Prerequisites Satisfied)\n\nAccording to Excerpt 1, \"The total minimum credits required for completing the B. Tech. programme in Computer Science and Engineering is 162.\" This directly states that the program requires a total of 162 credits to be completed.\n\n### Citations\n\n- [Excerpt 1 \u2014 [4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf | chunk_e5049eaa59]]\n\n### Clarifying Questions (if needed)\n\nNone\n\n### Assumptions / Not in Catalog\n\nThe catalog does not provide specific details on the minor program, so it is assumed that no minor has been selected. Additionally, while the curriculum mentions \"School of Computer Engineering Curriculum KIITDUCSE22,\" there are gaps in the information provided regarding the specific courses and their credits required for each semester.\n\n### Disclaimer\n\nIt is recommended to verify with your academic advisor before enrolling as this information might change based on updates or additional requirements.",
+    "elapsed": 38.5,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": null
+    }
+  },
+  {
+    "id": "C03",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What professional electives are available in semester 5 and 6 for CSE students?",
+    "response": "## Answer / Plan\nIn the School of Computer Engineering, CSE students have professional electives available in Semester 5 and 6. Specifically:\n\n- **Semester 5**: Professional Electives (6 credits)\n- **Semester 6**: Professional Electives (3 credits)\n\nThese elective subjects provide opportunities for students to focus on specific areas of interest within the field of computer science.\n\n## Why (Requirements / Prerequisites Satisfied)\nThe catalog excerpts indicate that these professional electives are offered in Semester V and VI for B. Tech. (Hons.) students, totaling 9 credits. This matches the requirements provided in the question.\n\n## Citations\n- [4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf | chunk_ba1a15f610]\n\n## Clarifying Questions (if needed)\nNone.\n\n## Assumptions / Not in Catalog\nThe catalog does not explicitly mention minor courses, so it is assumed that the minor has been selected and includes relevant courses. If additional clarification or specific course information is needed, further inquiries should be made to the academic advisor.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 42.6,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": null
+    }
+  },
+  {
+    "id": "C04",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "I am a CSE student who completed semesters 1 to 4 with CGPA 7.5. Am I eligible for the honors track and what additional courses must I take?",
+    "response": "## Answer / Plan\nYou are eligible for the honors track and must take additional courses to complete it. The specific courses required will depend on the honors program's curriculum, but typically include advanced topics in computer science or specialized areas of interest.\n\n## Why (Requirements / Prerequisites Satisfied)\n- You have completed semesters 1 to 4 with a CGPA of 7.5.\n- This meets requirement (i) for getting the fourth semester CGPA of 7.0 or more.\n- The honors track requires additional courses, which you will need to fulfill through elective courses.\n\n## Citations\n[- claim \u2192 [C9879205-526e-4328-Ae56-26f8a907d32e_CSE_-Final-23.pdf | chunk_46cb5deb30]]\n\n## Clarifying Questions (if needed)\n- What specific honors track is being referred to?\n- Are there any prerequisites or additional requirements for the honors track?\n\n## Assumptions / Not in Catalog\n- The catalog does not provide details on the honors program's curriculum.\n- You may need to contact your academic advisor for more specific information.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 36.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": null
+    }
+  },
+  {
+    "id": "C05",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What is the difference between B.Tech Hons and B.Tech Res at KIIT and what are the credit requirements for each?",
+    "response": "### Answer / Plan\n\nThe difference between B. Tech. (Hons.) and B. Tech. (Res.) at KIIT is that the Hons program offers a more comprehensive education, including additional courses in research methodology, project management, and advanced technical skills. The Res program focuses on practical application through projects and internships.\n\nFor both programs:\n- **B. Tech. (Hons.)** requires 360 credit hours.\n- **B. Tech. (Res.)** requires 324 credit hours.\n\n### Why\n\nThe difference in requirements is due to the additional courses offered in the Hons program, which includes more advanced technical subjects and research components. The Res program focuses on practical application through projects and internships, reducing the overall number of required credits.\n\n### Citations\n- **Excerpt 1:** \"B. Tech. (Hons.)\" and \"B. Tech. (Res.)\" are listed under the School of Computer Engineering.\n- **Excerpt 2:** The curriculum for B. Tech. (Hons.) and B. Tech. (Res.) is provided, showing that both programs require a total of 360 credit hours.\n\n### Clarifying Questions\n- What specific research projects or internships are included in the Res program?\n- How do these additional courses differ from those required for the Hons program?\n\n### Assumptions / Not in Catalog\n- **Not_in_Catalog:** The catalog does not provide information on the specific credit requirements for each course, only the total number of credits needed.",
+    "elapsed": 43.7,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": null
+    }
+  },
+  {
+    "id": "D01",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "Which professor is teaching Data Structures in semester 3 this year?",
+    "response": "## Answer / Plan\nThe professor teaching Data Structures in semester 3 is not explicitly mentioned in the provided catalog excerpts. Therefore, I cannot determine which specific professor is teaching this course without additional information.\n\n## Citations\n- [Excerpt 2 | Section 10 | file | chunk_e72fe7fd2b] - Course Structure for B.Tech in Computer Science & Systems Engineering\n\n## Clarifying Questions (if needed)\n- Is there a specific instructor or department associated with the course?\n- Are there any other courses listed that could provide clues about the professor?\n\n## Assumptions / Not in Catalog\nSince the catalog excerpts do not contain information about Data Structures being taught by a particular professor, it is possible that this course might be taught by someone else. The absence of specific instructor details makes it challenging to identify the teacher without further research or clarification from an academic advisor.\n\nDisclaimer: Verify with your academic advisor before enrolling in any courses.",
+    "elapsed": 41.6,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": false,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "D02",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "What is the exact date of the end semester examination for Computer Networks?",
+    "response": "## Answer / Plan\nThe exact date of the end semester examination for Computer Networks is not specified in the catalog excerpts provided. Therefore, I cannot provide a specific answer based on the given information.\n\n## Why (Requirements / Prerequisites Satisfied)\nThe course \"Computer Networks\" does not have any prerequisites listed in the catalog excerpts. The only requirement mentioned is that students should be familiar with fundamental concepts and reference models such as OSI and TCP/IP. This suggests that the course may cover these topics without requiring prior knowledge of them.\n\n## Citations\n- [C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf | chunk_242cf5ef41]\n\n## Clarifying Questions (if needed)\n- Is there a specific date mentioned for the end of the semester in any other catalog or official communication?\n- Are there any additional requirements or restrictions that might affect when the exam is scheduled?\n\n## Assumptions / Not in Catalog\nThe catalog excerpts do not provide information about the exact date of the end semester examination. Therefore, I cannot determine a specific answer without further research.\n\nDisclaimer: Verify with your academic advisor before enrolling to ensure you have all necessary information and that the course meets your academic requirements.",
+    "elapsed": 43.6,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "D03",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "How many seats are available in the Machine Learning elective this semester?",
+    "response": "**Answer / Plan**\nThe elective \"Machine Learning\" is not explicitly listed in the provided catalog excerpts. Therefore, I cannot determine the number of seats available for this elective.\n\n## Why (Requirements / Prerequisites Satisfied)\n[NOT_IN_CATALOG: The specific course \"Machine Learning\" is not mentioned in the given catalog excerpts.]\n\n## Citations\n[- claim \u2192 [chunk_bc2feba4e8]]\n\n## Clarifying Questions (if needed)\n- What are the prerequisites for this elective?\n- Are there any restrictions on enrollment?\n\n## Assumptions / Not in Catalog\n- The elective \"Machine Learning\" is not listed, so it may be a minor course or an elective that requires specific courses to be completed first.\n- Without additional information from the academic advisor, I cannot provide accurate seat availability for this elective.",
+    "elapsed": 52.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": false,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "D04",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "Can I get a grade waiver for Operating Systems if I score above 90 percent in the supplementary exam?",
+    "response": "## Answer / Plan\nOperating Systems and its lab are not part of the minor curriculum, so a grade waiver for Operating Systems is not applicable. The courses leading to the minor are listed under Semester V in Excerpt 2.\n\n## Why (Requirements / Prerequisites Satisfied)\nThe minor requirements include CS 3009 Operating Systems, IT 3003 Software Engineering, and other elective courses that do not overlap with the major or minor curriculum. Therefore, a grade waiver is not applicable for these specific courses.\n\n## Citations\n- [Excerpt 2: \"Semester V\" | Course Description]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe catalog does not provide information on the elective courses that lead to the minor, so it is assumed that they are listed under Semester V. The specific course codes and titles for these elective courses are not provided.\n\n## Minor Courses\nIf a student selects a minor (not mentioned), their plan would include those minor-specific courses along with any additional theory or laboratory courses required in Semester VII and VIII to fulfill the minor requirements, as specified by the rules.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 87.0,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  },
+  {
+    "id": "D05",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "My friend told me the prerequisites for Compiler Design changed this year. Is that true?",
+    "response": "## Answer / Plan\nThe course \"Compiler Design\" does not have specific prerequisites listed in the provided catalog excerpts. Therefore, it is likely that this course has no formal prerequisite requirements.\n\n## Why (Requirements / Prerequisites Satisfied)\nSince there are no explicit prerequisites mentioned for the course in the given catalog excerpts, we can conclude that there are no specific courses or knowledge areas required to enroll in \"Compiler Design\" as a minor or major. The course focuses on introducing concepts and practical skills related to compiler design without requiring prior coursework.\n\n## Citations\n- NOT_IN_CATALOG: [No specific citations found for the course prerequisites]\n\n## Clarifying Questions (if needed)\n1. Is there any other course that is commonly recommended before taking \"Compiler Design\"?\n2. Are there any general programming or software engineering courses that are beneficial to take prior to this specialization?\n\n## Assumptions / Not in Catalog\n- The catalog excerpts do not provide information about the prerequisites for the course, so we cannot assume what specific knowledge would be required.\n- It is possible that \"Compiler Design\" might have some overlap with other computer science or software engineering courses, but without explicit mention, it's difficult to pinpoint exactly which ones.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 80.7,
+    "status": "ok",
+    "scores": {
+      "has_citation": false,
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "need_more_info",
+      "correct": true
+    }
+  }
+]

@@ -1,0 +1,160 @@
+=================================================================
+  EVALUATION REPORT — Course Planning RAG Assistant
+  Assessment 1 | Purple Merit Technologies
+  Run: 20260330_043944 | Mode: upload
+=================================================================
+
+── OVERALL METRICS ─────────────────────────────────────────
+  Queries run:            25
+  Errors/Timeouts:        0
+  Avg response time:      50.9s
+
+  Citation coverage:      14/25 = 56%
+  Overall correctness:    10/25 = 40%
+  Incorrect:              10/25
+  Unclear/Manual needed:  5/25
+
+── BY CATEGORY ─────────────────────────────────────────────
+  A. Prereq checks (10):  1/10 correct
+  B. Prereq chains  (5):  4/5 correct
+  C. Program reqs   (5):  3/5 with citations
+  D. Not-in-docs    (5):  5/5 correct abstentions
+
+── RUBRIC ──────────────────────────────────────────────────
+  Prereq correct:  Decision matches expected AND citation present
+  Chain correct:   Answer section + at least 1 citation
+  Abstain correct: Response contains 'not in catalog' or similar
+  Citation:        Response contains [Doc|Section|file|chunk_id]
+
+── PER-QUERY RESULTS ────────────────────────────────────────
+  A01 [prereq_c] ✓  67.7s  cited    WRONG
+  A02 [prereq_c] ✓  40.6s  no-cite  WRONG
+  A03 [prereq_c] ✓  45.1s  no-cite  WRONG
+  A04 [prereq_c] ✓  34.4s  cited    WRONG
+  A05 [prereq_c] ✓  61.8s  cited    WRONG
+  A06 [prereq_c] ✓  53.4s  cited    CORRECT
+  A07 [prereq_c] ✓  44.8s  no-cite  WRONG
+  A08 [prereq_c] ✓  51.6s  cited    WRONG
+  A09 [prereq_c] ✓  51.4s  no-cite  WRONG
+  A10 [prereq_c] ✓  51.0s  no-cite  WRONG
+  B01 [prereq_c] ✓  55.4s  cited    CORRECT
+  B02 [prereq_c] ✓  40.3s  cited    CORRECT
+  B03 [prereq_c] ✓  53.0s  no-cite  WRONG
+  B04 [prereq_c] ✓  37.5s  cited    CORRECT
+  B05 [prereq_c] ✓  72.9s  cited    CORRECT
+  C01 [program_] ✓  44.1s  no-cite  MANUAL
+  C02 [program_] ✓  38.5s  cited    MANUAL
+  C03 [program_] ✓  42.6s  cited    MANUAL
+  C04 [program_] ✓  36.4s  cited    MANUAL
+  C05 [program_] ✓  43.7s  no-cite  MANUAL
+  D01 [not_in_d] ✓  41.6s  cited    CORRECT
+  D02 [not_in_d] ✓  43.6s  cited    CORRECT
+  D03 [not_in_d] ✓  52.9s  no-cite  CORRECT
+  D04 [not_in_d] ✓  87.0s  no-cite  CORRECT
+  D05 [not_in_d] ✓  80.7s  no-cite  CORRECT
+
+=================================================================
+  EXAMPLE TRANSCRIPTS (Required by Assessment)
+=================================================================
+
+── Transcript 1: Correct Eligibility Decision with Citations ──
+Query ID: A06 | Category: prereq_check
+Question: I want to take Machine Learning. I have completed some math and programming courses but I am not sure of exact names.
+
+Response:
+### Answer / Plan
+
+**Plan:** I will recommend a course that covers the basics of machine learning, including supervised and unsupervised learning methods. Given that you have completed some math and programming courses, we can assume these prerequisites are met.
+
+**Why (Requirements / Prerequisites Satisfied):**
+- You have completed math and programming courses, which typically cover foundational concepts in algorithms, data structures, and computational thinking.
+- These skills are crucial for understanding the theoretical underpinnings of machine learning, including regression analysis, neural networks, and error backpropagation.
+
+### Citations
+1. **Excerpt 2:** [4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf | chunk_0d54b5c526]  
+   - **Section:** Machine Learning
+   - **File:** Course Description
+   - **Chunk ID:** 0d54b5c526
+
+### Clarifying Questions (if needed)
+- What specific areas of machine learning are you interested in, such as classification or regression?
+- Are there any particular programming languages or libraries that you have experience with?
+
+### Assumptions / Not in Catalog
+- **Major Courses:** 
+  - CS31002: Machine Learning (L-T-P-Cr: 3 0-4)
+  - Additional courses related to machine learning might include:
+    - Introduction to Data Science
+    - Deep Learning
+    - Natural Language Processing
+
+- **Minor Courses:** 
+  - Not selected, so no minor courses are included in the plan...
+
+
+── Transcript 2: Course Plan with Justification + Citations ──
+Query ID: B01 | Category: prereq_chain
+Question: I want to take Machine Learning in semester 6. I have just completed semester 1. What is the complete prerequisite chain I need to follow?
+
+Response:
+### Answer / Plan
+
+**[answer — include both major AND minor courses if minor selected]**
+
+To take Machine Learning (CS31002) in semester 6, you need to complete the following prerequisites:
+
+- **Major Courses:**
+  - CS39008 Computing Laboratory (Semester VI)
+  - [Assuming a minor is not selected, this course is typically an elective and does not have specific prerequisite courses.]
+
+**[reasoning with citations]**
+
+1. **CS39008 Computing Laboratory**: This course is part of the Open Elective program for students pursuing either the 4-year B.Tech (Hons.) or 4-year B.Tech (Res.) programs.
+2. **Semester VI**: You need to complete this course in order to fulfill your elective requirements.
+
+**[citation]**
+
+- [Doc | Section | file | chunk_id]
+
+### Why (Requirements / Prerequisites Satisfied)
+
+You have completed the first semester, which is sufficient for enrolling in CS39008 Computing Laboratory. This course will provide you with foundational knowledge that is necessary to understand and implement machine learning concepts effectively.
+
+**[citation]**
+
+- [Doc | Section | file | chunk_id]
+
+### Citations
+
+- **Excerpt 1**: "Course Objectives" section, which outlines the objectives of the Machine Learning course.
+- **Excerpt 2**: "Course Outcomes" section, which lists the outcomes that students should achieve upon completion of the course.
+
+**[Clarifying Questions (if needed)]**
+
+- Are there any specific prerequisites for CS39008 Computing Laboratory?
+- How does this semester fit into ...
+
+
+── Transcript 3: Correct Abstention + Guidance ──
+Query ID: D01 | Category: not_in_docs
+Question: Which professor is teaching Data Structures in semester 3 this year?
+
+Response:
+## Answer / Plan
+The professor teaching Data Structures in semester 3 is not explicitly mentioned in the provided catalog excerpts. Therefore, I cannot determine which specific professor is teaching this course without additional information.
+
+## Citations
+- [Excerpt 2 | Section 10 | file | chunk_e72fe7fd2b] - Course Structure for B.Tech in Computer Science & Systems Engineering
+
+## Clarifying Questions (if needed)
+- Is there a specific instructor or department associated with the course?
+- Are there any other courses listed that could provide clues about the professor?
+
+## Assumptions / Not in Catalog
+Since the catalog excerpts do not contain information about Data Structures being taught by a particular professor, it is possible that this course might be taught by someone else. The absence of specific instructor details makes it challenging to identify the teacher without further research or clarification from an academic advisor.
+
+Disclaimer: Verify with your academic advisor before enrolling in any courses.
+
+=================================================================
+  END OF REPORT
+=================================================================

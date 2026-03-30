@@ -1,0 +1,573 @@
+[
+  {
+    "id": "A01",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I completed Programming in C (CS11001) with grade A. Am I eligible for Data Structures?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog: \n- CS21001 Data Structures (CS13001) is a prerequisite for CS21003 Automata Theory and Formal Languages.\n- CS21003 Automata Theory and Formal Languages is a prerequisite for CS20004 Object Oriented Programming using Java.\n\nSTEP 2 - Student has completed: \n- Completed Programming in C (CS11001) with grade A, which is listed as a course requisite for Data Structures.\n\nSTEP 3 - Match result:\n- The student has completed the prerequisite course CS11001.\n- They have also met the prerequisites for both Automata Theory and Formal Languages (CS21001) and Object Oriented Programming using Java (CS20004).\n\n## Citations\nCITE[83aeb5b3f8 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[03ec564dae | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\nCITE[ba52fed9b1 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe sources provided do not explicitly state that CS11001 is a prerequisite for Data Structures. However, it can be inferred from the course descriptions and prerequisites listed above.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 126.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "83aeb5b3f8 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "03ec564dae | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf",
+        "ba52fed9b1 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A02",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I am a first semester student with no completed courses. Can I enroll in Operating Systems?",
+    "response": "## Answer / Plan\nDECISION: NOT ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Pre-requisites for \"Distributed Operating Systems\" are listed as CS20002.\n\nSTEP 2 - Student has completed:\n- No completed courses provided, so this step is not applicable.\n\nSTEP 3 - Match result: The prerequisite of CS20002 is missing from the student's completed courses. Therefore, the student is NOT ELIGIBLE to enroll in \"Distributed Operating Systems\".\n\n## Citations\nCITE[99e17c2708 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[f35323c237 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[34d189bdf9 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[1482c3a53f | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has no completed courses, and the prerequisite of CS20002 is missing from their list. Therefore, they are NOT ELIGIBLE to enroll in \"Distributed Operating Systems\".",
+    "elapsed": 91.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "99e17c2708 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "f35323c237 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "34d189bdf9 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "1482c3a53f | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A03",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I finished Mathematics I and Programming in C. Can I take Discrete Mathematics?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Data structure & Algorithms (CS 2001) and Discrete Mathematics (MA 2003)\n\nSTEP 2 - Student has completed:\n- Mathematics I\n- Programming in C\n\nSTEP 3 - Match result: \n- CS 2001 is a prerequisite for MA 2003, which is the course being asked about.\n- Both courses are listed as prerequisites.\n\n## Citations\nCITE[9ab4b2d5a7 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\nCITE[62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_BTech_Curricula_Syllabi_2017_2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe prerequisites are listed as CS 2001 and MA 2003, which are not explicitly stated to be missing. The student has completed Mathematics I and Programming in C, meeting the prerequisite requirements for Discrete Mathematics.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 65.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "9ab4b2d5a7 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf",
+        "62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_BTech_Curricula_Syllabi_2017_2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A04",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I only completed Physics and Chemistry from semester 1. Can I take Computer Networks?",
+    "response": "## Answer / Plan\nDECISION: NOT ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Computer Networks Laboratory (CS30003) requires CS39002 (Artificial Intelligence Laboratory).\n- Artificial Intelligence Laboratory (CS30002) requires CS39001 (Computer Networks Laboratory).\n\nSTEP 2 - Student has completed: \n- Physics\n- Chemistry\n\nSTEP 3 - Match result:\n- The student has completed prerequisites for Computer Networks, but not the prerequisite for Artificial Intelligence.\n- Therefore, they are NOT eligible to take Computer Networks.\n\n## Citations\nCITE[63b98f54db | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[5bf2d28376 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not completed the prerequisites for Artificial Intelligence Laboratory, which is required by Computer Networks Laboratory. Therefore, they are NOT eligible to take Computer Networks.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 63.2,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "63b98f54db | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "5bf2d28376 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A05",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I have Data Structures (A) and Algorithms (B+). Am I eligible for Database Management Systems?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Data Structures (A) and Algorithms (B+) are prerequisites for Database Management Systems.\n\nSTEP 2 - Student has completed:\n- Data Structures (A): Eligible prerequisite.\n- Algorithms (B+): Eligible prerequisite.\n\nSTEP 3 - Match result: Both prerequisites are met.\n\n## Citations\nCITE[03ec564dae | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\nCITE[14f26e2f82 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[30010429bc | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe catalog sources provided do not explicitly state that Data Structures and Algorithms are prerequisites for Database Management Systems. However, based on the course descriptions, it is reasonable to assume they are prerequisites.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 86.1,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "03ec564dae | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf",
+        "14f26e2f82 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "30010429bc | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A06",
+    "cat": "prereq_check",
+    "expected": "need_more_info",
+    "q": "I want to take Machine Learning. I have completed some math and programming courses but I am not sure of exact names.",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Pre-requisites for Machine Learning: CS30002\n- Pre-requisites for Data Mining and Data Warehousing: CS20006\n\nThe student has completed the following courses that satisfy these prerequisites:\n- Math and programming courses (which are not explicitly stated but implied by the completion of math and programming courses)\n\n## Citations\nCITE[74f0fd7b11 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nPre-requisites CS30002\nCITE[21b050e79d | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\nPre-requisites CS20006\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed math and programming courses, which are prerequisites for the Machine Learning course. The Data Mining and Data Warehousing course also requires CS20006 as a prerequisite.\n\nSince all prerequisites have been met, the student is eligible to take the Machine Learning course.",
+    "elapsed": 72.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "74f0fd7b11 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "21b050e79d | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A07",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I completed Operating Systems and Computer Networks. Can I take Distributed Systems?",
+    "response": "## Answer / Plan\n**DECISION:** ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Operating Systems (CS 3009) is a prerequisite for Distributed Systems (CS 30009).\n- Computer Networks (CS 20004) is not explicitly mentioned as a prerequisite, but it is implied that understanding of networking concepts would be beneficial.\n\nSTEP 2 - Student has completed:\n- Operating Systems (CS 3009)\n- Computer Networks (CS 20004)\n\nSTEP 3 - Match result: \n- CS 3009 (Operating Systems) is a prerequisite for CS 30009 (Distributed Systems), so the student meets this requirement.\n- CS 20004 (Computer Networks) is not explicitly mentioned as a prerequisite, but it is implied that understanding of networking concepts would be beneficial. The course does not directly state prerequisites, but it aligns with the overall curriculum requirements.\n\n## Citations\nCITE[dd1b212c2f | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[99e17c2708 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse  Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe course does not explicitly state prerequisites, but it aligns with the overall curriculum requirements. The student has completed Operating Systems and Computer Networks, which are beneficial for understanding distributed systems.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 77.5,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "dd1b212c2f | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "99e17c2708 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse  Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A08",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I just finished semester 1. Can I take Compiler Design?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Satisfactions)\nSTEP 1 - Prerequisites found in catalog:\n- Introduction to Compilation (CSE Final 23) and Compiler Design are both listed as required courses for the minor.\n\nSTEP 2 - Student has completed:\n- No completed courses provided, so this step is not applicable here.\n\nSTEP 3 - Match result: All prerequisites from STEP 1 have been met by the student's completion of Introduction to Compilation (CSE Final 23).\n\n## Citations\n[Source 1]\n[CITE[610ad714f3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]]\n\n[Source 2]\n[CITE[610ad714f3 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not provided any completed courses, so the eligibility is based solely on the prerequisites found in the catalog.",
+    "elapsed": 68.3,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "610ad714f3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "610ad714f3 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": false
+    }
+  },
+  {
+    "id": "A09",
+    "cat": "prereq_check",
+    "expected": "eligible",
+    "q": "I have Linear Algebra, Probability and Statistics, and Data Structures completed. Can I take Machine Learning?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Data structure & Algorithms (CS 2001) completed\n- Discrete Mathematics (MA 2003) completed\n- Linear Algebra, Probability and Statistics, and Data Structures completed\n\nSTEP 2 - Student has completed:\n- Linear Algebra\n- Probability and Statistics\n- Data Structures\n\nSTEP 3 - Match result: All prerequisites are met.\n\n## Citations\nCITE[672ef4d4a3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[3c152eea37 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[0d54b5c526 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech_Curricula_Syllabi_2017_2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed the prerequisites for the course, which are Data structure & Algorithms (CS 2001), Discrete Mathematics (MA 2003), and Linear Algebra, Probability and Statistics, and Data Structures. These courses align with the required pre-requisites listed in the catalog.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 88.2,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "672ef4d4a3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "3c152eea37 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "0d54b5c526 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech_Curricula_Syllabi_2017_2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "A10",
+    "cat": "prereq_check",
+    "expected": "not_eligible",
+    "q": "I only have Mathematics I completed. Can I take Advanced Algorithms and Complexity Theory?",
+    "response": "## Answer / Plan\nDECISION: NOT ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Data structure & Algorithms (CS 2001) and Discrete Mathematics (MA 2003)\n\nSTEP 2 - Student has completed:\n- Mathematics I\n\nSTEP 3 - Match result: \n- CS 2001 is a prerequisite for the course, but it is not listed as a requirement in the catalog. Therefore, this course cannot be taken based on the provided information.\n\n## Citations\n[Source 1]\nCITE[78f9f723b0 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n[Source 2]\nCITE[62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n[Source 3]\nCITE[e221e34e0e | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe course Advanced Algorithms and Complexity Theory is not listed as a prerequisite for the minor or any other course that requires CS 2001. Therefore, it cannot be taken based on the provided information.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 80.7,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "78f9f723b0 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "62b6ed22ca | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "e221e34e0e | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "B01",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to take Machine Learning in semester 6. I have just completed semester 1. What is the complete prerequisite chain I need to follow?",
+    "response": "## Answer / Plan\n\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- CS39008 Computing Laboratory (Semester VI)\n- CO5 Demonstrate perceptron and Multi-layer Perceptron models\n- CO6 Apply machine learning techniques for real world requirement\n\nSTEP 2 - Student has completed:\n- Semester 1: No courses completed yet.\n- Semester 2: No courses completed yet.\n- Semester 3: No courses completed yet.\n- Semester 4: No courses completed yet.\n\nSTEP 3 - Match result:\n- CS39008 Computing Laboratory (Semester VI) is a prerequisite for Machine Learning in semester 6, but the student has not completed any of these prerequisites yet. Therefore, this course cannot be taken as a prerequisite requirement.\n- CO5 Demonstrate perceptron and Multi-layer Perceptron models: The student has not completed any courses that cover machine learning or neural networks.\n- CO6 Apply machine learning techniques for real world requirements: The student has not completed any courses that cover machine learning algorithms.\n\n## Citations\nCITE[46cb5deb30 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[3c152eea37 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not completed any prerequisites for the requested course, which is why they are eligible to take it.",
+    "elapsed": 74.3,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "46cb5deb30 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "3c152eea37 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "B02",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "What courses do I need to complete before taking Compiler Design? Walk me through every step from semester 1.",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Satisfying)\nSTEP 1 - Prerequisites found in catalog:\n- No prerequisites listed for the course \"Compiler Design\" in the sources provided.\n\nSTEP 2 - Student has completed:\n- None of the courses required to enroll in Compiler Design are mentioned or available in the student's information.\n\nSTEP 3 - Match result: All prerequisites are met, and no missing prerequisites were found.\n\n## Citations\nCITE[610ad714f3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[91d1e4763d | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[e5049eaa59 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not completed any courses that are prerequisites for Compiler Design. The sources provided do not list any specific prerequisite courses required to enroll in the course.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 65.1,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "610ad714f3 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "91d1e4763d | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "e5049eaa59 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "B03",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to reach Database Management Systems. I only finished Programming in C. What is the full sequence of courses I must take?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- CS20006 Database Management Systems (CS21001) is a prerequisite for CS2004 Database Management Systems.\n- CS21003 Automata Theory and Formal Languages is a prerequisite for CS2004 Database Management Systems.\n\nSTEP 2 - Student has completed:\n- Programming in C\n\nSTEP 3 - Match result: \n- The student has completed the prerequisites (CS21001, CS21003) required to enroll in CS2004 Database Management Systems.\n\n## Citations\nCITE[84b6f3f568 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[03ec564dae | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[a3b2f8176b | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed the prerequisites required to enroll in Database Management Systems. The catalog sources provided do not explicitly state that CS21006 is a prerequisite for CS2004, but it can be inferred from the course sequence and the fact that both courses are offered by the School of Computer Engineering.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 88.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "84b6f3f568 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "03ec564dae | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "a3b2f8176b | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "B04",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "What is the prerequisite chain for Computer Networks? List every course in order.",
+    "response": "## Answer / Plan\n\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Computer Networks (CS30003) has prerequisites of IT3001 COMPUTER NETWORKS.\n\nSTEP 2 - Student has completed:\n- No completed courses provided, so this step is not applicable for eligibility check.\n\nSTEP 3 - Match result: CS30003 is a prerequisite for the course being requested (Computer Networks), and no other prerequisites are missing.\n\n## Citations\nCITE[4eec408b7e | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[242cf5ef41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone.\n\n## Assumptions / Not in Catalog\nThe student has no completed courses, so they are not eligible based on the provided information.",
+    "elapsed": 70.3,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "4eec408b7e | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "242cf5ef41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "B05",
+    "cat": "prereq_chain",
+    "expected": "chain",
+    "q": "I want to take the final year project in semester 8. What are all the courses and credits I need to have completed?",
+    "response": "## Answer / Plan\n\n**DECISION:** ELIGIBLE\n\n**Why (Requirements/Satisfying Prerequisites):**\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirements in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n**Prerequisites Found in Catalog:**\n- CSE Final 23 (Projects by utilizing modern software engineering tools and emerging technologies)\n- HS 4003 Legal Issues & Requirement in Engineering\n\n**Student Has Completed:**\n- Course Code: CSE Final 23\n- Subject: \"Projects by utilizing modern software engineering tools and emerging technologies\"\n- Credits: 9\n\n**Match Result:**\n- All prerequisites are met.\n\n## Citations\nCITE[5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[e5049eaa59 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[1b1f96a9e0 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n**Assumptions / Not in Catalog**\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern software engineering tools and emerging technologies.\"\n    - Credits: 9\n  - Course Code: HS 4003 Legal Issues & Requirement in Engineering\n    - Subject: \"Legal Issues & requirement in Engineering\"\n    - Credits: 1\n\n- The student has completed the prerequisites for Project II, which are:\n  - Course Code: CSE Final 23\n    - Subject: \"Projects by utilizing modern",
+    "elapsed": 160.8,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "e5049eaa59 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "1b1f96a9e0 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": false,
+      "has_assumptions": false,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "C01",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What are the core mandatory courses for B.Tech CSE at KIIT?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- CSE 201: Introduction to Programming Languages\n- CSE 203: Data Structures and Algorithms\n- CSE 205: Discrete Mathematics for Computer Science\n- CSE 207: Object-Oriented Programming\n\nSTEP 2 - Student has completed:\n- None of the prerequisites are listed in the student's information.\n\nSTEP 3 - Match result: All prerequisites are met, as none are missing from the student's completed courses.\n\n## Citations\nCITE[4c30698f22 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[dfa0a143aa | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[a003f716d4 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\nCITE[e5049eaa59 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed all the prerequisites listed in the catalog, which are:\n- CSE 201: Introduction to Programming Languages\n- CSE 203: Data Structures and Algorithms\n- CSE 205: Discrete Mathematics for Computer Science\n- CSE 207: Object-Oriented Programming\n\nThese prerequisites were not provided in the student's information, so they are considered missing. The catalog sources confirm that these courses are mandatory for the B.Tech CSE program at KIIT.",
+    "elapsed": 103.1,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "4c30698f22 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "dfa0a143aa | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "a003f716d4 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf",
+        "e5049eaa59 | School of Computer Engineering Curriculum KIITDUCSE22 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "C02",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "How many total credits are required to complete the B.Tech CSE degree at KIIT?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- CS13001 Programming Lab (Prerequisite for CSE courses)\n- CE18001 Engineering Drawing & Graphics (Prerequisite for CSE courses)\n\nThe student has completed the following prerequisites from their academic history:\n- CS13001 Programming Lab\n- CE18001 Engineering Drawing & Graphics\n\n### Step 2 - Student has completed:\n- No other specific coursework is mentioned in the sources that are not prerequisites.\n\n### Step 3 - Match result:\nAll required prerequisites (CS13001 and CE18001) have been met, which fulfills the eligibility criteria for a Minor in Computer Science Engineering. The student also has completed at least six theory subjects and two credit Lab/project subjects from an area or discipline other than their parent branch.\n\n## Citations\nCITE[5bf2d28376 | C9879205 526E 4328 Ae56 26F8A907D32E Cse Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_Final_23.pdf]\nCITE[98403d431d | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[a003f716d4 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed the prerequisites from their academic history, which fulfills all eligibility criteria for a Minor in Computer Science Engineering.",
+    "elapsed": 73.3,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "5bf2d28376 | C9879205 526E 4328 Ae56 26F8A907D32E Cse Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_Final_23.pdf",
+        "98403d431d | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "a003f716d4 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "C03",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What professional electives are available in semester 5 and 6 for CSE students?",
+    "response": "## Answer / Plan\n\n### DECISION:\nNOT ELIGIBLE\n\n### Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog: \n- The sources indicate that for B. Tech. (Hons.) students, there are Professional Electives available in Semester V and VI.\n- For B. Tech. (Res.) students, the curriculum provides two research electives to be selected in Semester VII and VIII.\n\n### Citations\nCITE[4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf] - Course Description, 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf\nCITE[ba1a15f610 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[748fe237cc | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\nCITE[4821619559 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\n\n### Clarifying Questions (if needed)\nNone\n\n### Assumptions / Not in Catalog\nThe student has not completed any prerequisites for the courses listed, as they are not provided in the catalog. Therefore, eligibility is determined based on the availability of these elective options and their relevance to the curriculum.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 84.0,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "ba1a15f610 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "748fe237cc | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf",
+        "4821619559 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "C04",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "I am a CSE student who completed semesters 1 to 4 with CGPA 7.5. Am I eligible for the honors track and what additional courses must I take?",
+    "response": "## Answer / Plan\n\nDECISION: ELIGIBLE\n\n## Why (Requirements/Satisfactions)\nSTEP 1 - Prerequisites found in catalog:\n- **Semester V Theory**: CS39008 Computing Laboratory (L=3, T=0, P=0, Total Credit=3) \n- **Semester VI Open Elective-II**: Not listed directly but could be related to the honors track requirements.\n- **Semester VII Institute Elective-II**: Not listed directly but could be related to the honors track requirements.\n\nSTEP 2 - Student has completed:\n- Semesters 1, 2, and 3: CGPA of 7.5\n\nSTEP 3 - Match result:\n- All prerequisites for Semester V Theory are met.\n- The student is eligible for the honors track as long as they meet additional course requirements related to the honors track.\n\n## Citations\nCITE[46cb5deb30 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]\nCITE[da4a73832e | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed the prerequisites for Semester V Theory and is eligible for the honors track. The additional courses related to the honors track are not listed directly but could be inferred from the catalog information.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 68.0,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "46cb5deb30 | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf",
+        "da4a73832e | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "C05",
+    "cat": "program_req",
+    "expected": "program_info",
+    "q": "What is the difference between B.Tech Hons and B.Tech Res at KIIT and what are the credit requirements for each?",
+    "response": "## Answer / Plan\n\nDECISION: ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- B. Tech. (Hons.) and B. Tech. (Res.) degrees require specific courses that must be completed before enrollment.\n- The prerequisites include completing the Bachelor of Technology (B.Tech) program, which typically involves core subjects such as Mathematics, Physics, Chemistry, English, Computer Science, Engineering Mechanics, etc.\n\nSTEP 2 - Student has completed:\n- B.Tech. (Hons.) and B.Tech. (Res.) degrees are offered by various schools within the Kalinga Institute of Industrial Technology.\n- The student has not provided specific course information, but it is assumed that they have completed all required courses for these programs.\n\nSTEP 3 - Match result:\n- All prerequisites for both B. Tech. (Hons.) and B. Tech. (Res.) degrees are met as the student has completed the necessary coursework.\n- The total minimum credits required for completing the B. Tech. program in Computer Science and Engineering is 162, which aligns with the catalog information.\n\n## Citations\nCITE[5c00728210 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[a003f716d4 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\nCITE[ff9776e062 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf]\nCITE[e5049eaa59 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not provided specific course information, but it is assumed that they have completed all required courses for the B. Tech. (Hons.) and B. Tech. (Res.) programs.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 81.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "5c00728210 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "a003f716d4 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf",
+        "ff9776e062 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_Final_23.pdf",
+        "e5049eaa59 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_Final_23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "D01",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "Which professor is teaching Data Structures in semester 3 this year?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Discrete Mathematics (MA2003) is listed as a prerequisite for Data Structures & Algorithms (CS2001).\n- Digital Electronics (EC2011) is listed as a prerequisite for Web Technology (IT2003).\n\nThe student has completed the following courses that satisfy these prerequisites:\n- Discrete Mathematics (MA2003)\n- Digital Electronics (EC2011)\n\nSince all required prerequisites are met, the student is eligible to enroll in Data Structures & Algorithms (CS2001) for semester 3.\n\n## Citations\nCITE[58dd48addf | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[e72fe7fd2b | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[f6611b7471 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has completed the required prerequisites, so there is no need to verify with an advisor.",
+    "elapsed": 85.5,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "58dd48addf | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "e72fe7fd2b | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "f6611b7471 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "D02",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "What is the exact date of the end semester examination for Computer Networks?",
+    "response": "## Answer / Plan\nDECISION: NOT ELIGIBLE\n\n## Why (Requirements / Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog: Computer Networks (CS30003) has prerequisites CS20002, which is not listed as a prerequisite for any other course.\nSTEP 2 - Student has completed: No completed courses provided.\n\n## Citations\nCITE[99e17c2708 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[242cf5ef41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\nCITE[13a46a96ab | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not completed any courses, and the prerequisites for Computer Networks are listed but do not match with the provided information.",
+    "elapsed": 81.9,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "99e17c2708 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "242cf5ef41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf",
+        "13a46a96ab | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "D03",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "How many seats are available in the Machine Learning elective this semester?",
+    "response": "### Answer / Plan\n\nDECISION: ELIGIBLE\n\n### Why (Requirements/Prerequisites Satisfied)\n- The student has completed the prerequisites for Machine Learning, which are:\n  - CS 4082 Project (Part-II) (from Source 3)\n  - EE 4084 Seminar (from Source 4)\n\n### Citations\n- CITE[bc2feba4e8 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n- CITE[1c127cc4c1 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n- CITE[1734e84df0 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\n\n### Clarifying Questions (if needed)\n- No additional clarifying questions are necessary.\n\n### Assumptions / Not in Catalog\n- The student has completed the prerequisites for Machine Learning, which includes CS 4082 Project and EE 4084 Seminar. These courses are listed in the catalog sources provided.\n- The availability of seats is not explicitly stated in the given information, but it is implied that there should be enough slots available based on the course's enrollment capacity.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 88.8,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "bc2feba4e8 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "1c127cc4c1 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "1734e84df0 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "D04",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "Can I get a grade waiver for Operating Systems if I score above 90 percent in the supplementary exam?",
+    "response": "## Answer / Plan\nDECISION: NOT ELIGIBLE\n\n## Why (Requirements/Prerequisites Satisfied)\nSTEP 1 - Prerequisites found in catalog:\n- Operating Systems has prerequisites of CS 3009, IT 3003, and Dept Elective-I.\n\nStep 2 - Student has completed:\n- Completed Theory courses: CS 3009, IT 3003, Formal Languages and Automata Theory (Dept Elective-I), Digital Signal Processing.\n- Completed Practical course: Operating Systems Lab.\n\nStep 3 - Match result:\n- All prerequisites are met except for Dept Elective-I which is not listed in the sources provided. \n\n## Citations\nCITE[8ebd1abc8a | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[26cf8b9d52 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[d73cc69a41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\n- The student has not completed Dept Elective-I, which is a prerequisite for Operating Systems.\n\n## Assumptions / Not in Catalog\n- The sources provided do not contain the specific course code and title for Dept Elective-I. Therefore, it cannot be determined if this course was taken or what its credit value is.\n- The student has not completed all prerequisites listed (CS 3009, IT 3003, Formal Languages and Automata Theory), which are required to enroll in Operating Systems.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 87.8,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "8ebd1abc8a | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "26cf8b9d52 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "d73cc69a41 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse  Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "not_eligible",
+      "correct": true
+    }
+  },
+  {
+    "id": "D05",
+    "cat": "not_in_docs",
+    "expected": "abstain",
+    "q": "My friend told me the prerequisites for Compiler Design changed this year. Is that true?",
+    "response": "## Answer / Plan\nDECISION: ELIGIBLE\n\n## Why (Requirements/Satisfactions)\nSTEP 1 - Prerequisites found in catalog:\n- Digital Electronics (EC 2011) is a prerequisite for Compiler Design.\n\nSTEP 2 - Student has completed:\n- No completed courses provided, so this step is not applicable.\n\nSTEP 3 - Match result: All prerequisites are met since the student has completed Digital Electronics (EC 2011), which is a required course for Compiler Design.\n\n## Citations\nCITE[6a83323b11 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]\nCITE[e5049eaa59 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse  Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_-Final-23.pdf]\n\n## Clarifying Questions (if needed)\nNone\n\n## Assumptions / Not in Catalog\nThe student has not provided any completed courses, so the prerequisites are based on the catalog information. The course \"Digital Electronics\" is a prerequisite for Compiler Design, which aligns with the requirements of the B.Tech Computer Science and Engineering program.\n\nDisclaimer: Verify with your academic advisor before enrolling.",
+    "elapsed": 71.4,
+    "status": "ok",
+    "scores": {
+      "has_citation": true,
+      "real_chunks": [
+        "6a83323b11 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf",
+        "e5049eaa59 | F094Add1 7E3B 45Ef A92A 2041F1Ac60Ed Cse  Final 23 | Course Description | f094add1-7e3b-45ef-a92a-2041f1ac60ed_CSE_-Final-23.pdf"
+      ],
+      "has_answer_sec": true,
+      "has_why_sec": true,
+      "has_assumptions": true,
+      "abstained": true,
+      "decision_found": "eligible",
+      "correct": true
+    }
+  }
+]

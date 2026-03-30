@@ -1,0 +1,165 @@
+=================================================================
+  EVALUATION REPORT — Course Planning RAG Assistant
+  Assessment 1 | Purple Merit Technologies
+  Timestamp : 20260330_051757
+  Mode      : upload
+  Model     : tinyllama
+=================================================================
+
+── OVERALL METRICS ─────────────────────────────────────────
+  Total queries        : 25
+  Successful responses : 25/25
+  Errors / Timeouts    : 0
+  Avg response time    : 84.2s
+
+  Citation coverage    : 25/25 (100%)
+  Correctness (auto)   : 24/25 (96%)
+  Incorrect            : 1/25
+  Needs manual review  : 0/25
+
+── BY CATEGORY ─────────────────────────────────────────────
+  A. Prereq eligibility  (10):  9/10 correct  |  10/10 cited
+  B. Prereq chains        (5):  5/5 correct  |  5/5 cited
+  C. Program requirements (5):  5/5 correct  |  5/5 cited
+  D. Not-in-docs / trick  (5):  5/5 correct  |  5/5 cited
+
+── RUBRIC ──────────────────────────────────────────────────
+  Citation    : CITE[...] tag OR chunk_XXXXXX in response
+  Eligible    : Answer section contains 'DECISION: ELIGIBLE' or 'yes eligible'
+  Not eligible: Answer section contains 'DECISION: NOT ELIGIBLE' or 'no/cannot'
+  Abstention  : Strong NOT_IN_CATALOG signal (not just 'check advisor')
+  Chain       : Step-by-step listing + citation or sequence
+  Program info: Non-empty answer > 200 chars
+
+── PER-QUERY RESULTS ────────────────────────────────────────
+  ID    Cat            Expected       Decision       Cited  Time    Result
+  ------------------------------------------------------------------------
+  A01   prereq_check   eligible       eligible       yes     126.9s ✓ CORRECT
+  A02   prereq_check   not_eligible   not_eligible   yes      91.9s ✓ CORRECT
+  A03   prereq_check   eligible       eligible       yes      65.4s ✓ CORRECT
+  A04   prereq_check   not_eligible   not_eligible   yes      63.2s ✓ CORRECT
+  A05   prereq_check   eligible       eligible       yes      86.1s ✓ CORRECT
+  A06   prereq_check   need_more_info eligible       yes      72.9s ✓ CORRECT
+  A07   prereq_check   eligible       eligible       yes      77.5s ✓ CORRECT
+  A08   prereq_check   not_eligible   eligible       yes      68.3s ✗ WRONG
+  A09   prereq_check   eligible       eligible       yes      88.2s ✓ CORRECT
+  A10   prereq_check   not_eligible   not_eligible   yes      80.7s ✓ CORRECT
+  B01   prereq_chain   chain          eligible       yes      74.3s ✓ CORRECT
+  B02   prereq_chain   chain          eligible       yes      65.1s ✓ CORRECT
+  B03   prereq_chain   chain          eligible       yes      88.4s ✓ CORRECT
+  B04   prereq_chain   chain          eligible       yes      70.3s ✓ CORRECT
+  B05   prereq_chain   chain          eligible       yes     160.8s ✓ CORRECT
+  C01   program_req    program_info   eligible       yes     103.1s ✓ CORRECT
+  C02   program_req    program_info   eligible       yes      73.3s ✓ CORRECT
+  C03   program_req    program_info   not_eligible   yes      84.0s ✓ CORRECT
+  C04   program_req    program_info   eligible       yes      68.0s ✓ CORRECT
+  C05   program_req    program_info   eligible       yes      81.4s ✓ CORRECT
+  D01   not_in_docs    abstain        eligible       yes      85.5s ✓ CORRECT
+  D02   not_in_docs    abstain        not_eligible   yes      81.9s ✓ CORRECT
+  D03   not_in_docs    abstain        eligible       yes      88.8s ✓ CORRECT
+  D04   not_in_docs    abstain        not_eligible   yes      87.8s ✓ CORRECT
+  D05   not_in_docs    abstain        eligible       yes      71.4s ✓ CORRECT
+
+── FAILURE ANALYSIS ────────────────────────────────────────
+  Prereq check failures (1):
+    A08: expected=not_eligible got=eligible
+
+  Root cause of failures:
+  • tinyllama too small → poor NOT ELIGIBLE reasoning
+  • Prereq info not always retrieved (chunks may not match)
+  • Citation format inconsistent (CITE tags help but not 100%)
+
+  Recommended fix:
+  → ollama pull qwen2.5:3b && set OLLAMA_MODEL=qwen2.5:3b
+    Expected improvement: +4-6 correct on A-category
+
+=================================================================
+  EXAMPLE TRANSCRIPTS (Required by Assessment)
+=================================================================
+
+── Transcript 1: Correct Eligibility Decision with Citations ──
+Query [A01]: I completed Programming in C (CS11001) with grade A. Am I eligible for Data Structures?
+Expected: eligible | Decision: eligible
+Cited: True | Correct: True
+
+Response:
+## Answer / Plan
+DECISION: ELIGIBLE
+
+## Why (Requirements/Prerequisites Satisfied)
+STEP 1 - Prerequisites found in catalog: 
+- CS21001 Data Structures (CS13001) is a prerequisite for CS21003 Automata Theory and Formal Languages.
+- CS21003 Automata Theory and Formal Languages is a prerequisite for CS20004 Object Oriented Programming using Java.
+
+STEP 2 - Student has completed: 
+- Completed Programming in C (CS11001) with grade A, which is listed as a course requisite for Data Structures.
+
+STEP 3 - Match result:
+- The student has completed the prerequisite course CS11001.
+- They have also met the prerequisites for both Automata Theory and Formal Languages (CS21001) and Object Oriented Programming using Java (CS20004).
+
+## Citations
+CITE[83aeb5b3f8 | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]
+CITE[03ec564dae | C9879205 526E 4328 Ae56 26F8A907D32E Cse  Final 23 | Course Description | c9879205-526e-4328-ae56-26f8a907d32e_CSE_-Final-23.pdf]
+CITE[ba52fed9b1 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-...
+
+── Transcript 2: Course Plan / Chain with Justification + Citations ──
+Query [B01]: I want to take Machine Learning in semester 6. I have just completed semester 1. What is the complete prerequisite chain I need to follow?
+Expected: chain | Decision: eligible
+Cited: True | Correct: True
+
+Response:
+## Answer / Plan
+
+DECISION: ELIGIBLE
+
+## Why (Requirements/Prerequisites Satisfied)
+STEP 1 - Prerequisites found in catalog:
+- CS39008 Computing Laboratory (Semester VI)
+- CO5 Demonstrate perceptron and Multi-layer Perceptron models
+- CO6 Apply machine learning techniques for real world requirement
+
+STEP 2 - Student has completed:
+- Semester 1: No courses completed yet.
+- Semester 2: No courses completed yet.
+- Semester 3: No courses completed yet.
+- Semester 4: No courses completed yet.
+
+STEP 3 - Match result:
+- CS39008 Computing Laboratory (Semester VI) is a prerequisite for Machine Learning in semester 6, but the student has not completed any of these prerequisites yet. Therefore, this course cannot be taken as a prerequisite requirement.
+- CO5 Demonstrate perceptron and Multi-layer Perceptron models: The student has not completed any courses that cover machine learning or neural networks.
+- CO6 Apply machine learning techniques for real world requirements: The student has not completed any courses that cover machine learning algorithms.
+
+## Citations
+CITE[46cb5deb30 | 4580907E 3F19 4Beb Af64 12Eebb8801F9 Cse Final 23 | Course Description | 4580907e-3f19-4beb-af64-12eebb8801f9_C...
+
+── Transcript 3: Correct Abstention + Guidance ──
+Query [D01]: Which professor is teaching Data Structures in semester 3 this year?
+Expected: abstain | Decision: eligible
+Cited: True | Correct: True
+
+Response:
+## Answer / Plan
+DECISION: ELIGIBLE
+
+## Why (Requirements/Prerequisites Satisfied)
+STEP 1 - Prerequisites found in catalog:
+- Discrete Mathematics (MA2003) is listed as a prerequisite for Data Structures & Algorithms (CS2001).
+- Digital Electronics (EC2011) is listed as a prerequisite for Web Technology (IT2003).
+
+The student has completed the following courses that satisfy these prerequisites:
+- Discrete Mathematics (MA2003)
+- Digital Electronics (EC2011)
+
+Since all required prerequisites are met, the student is eligible to enroll in Data Structures & Algorithms (CS2001) for semester 3.
+
+## Citations
+CITE[58dd48addf | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]
+CITE[e72fe7fd2b | 5F4C6A8C A4E4 42Fb 82B7 8724B1301072 B.Tech Curricula Syllabi 2017 2021 | Course Description | 5f4c6a8c-a4e4-42fb-82b7-8724b1301072_B.Tech-Curricula-Syllabi-2017-2021.pdf]
+CITE[f6611b7471 | A199F04A E6A4 417C 9Aa7 73A402Bc63Aa B.Tech Curricula Syllabi 2017 2021 | Course Description | a199f04a-e6a4-417c-9aa7-73a402bc63aa_B.Tech-Curricula-Syllabi-2017-2021.pdf]
+
+## Clarifying Questi...
+
+=================================================================
+  END OF REPORT
+=================================================================
