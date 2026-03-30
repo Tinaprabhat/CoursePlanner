@@ -85,7 +85,7 @@ This system is built for Assessment 1 of the Purple Merit Technologies AI/ML Eng
 
 | Component | Choice | Reason |
 |---|---|---|
-| **LLM** | Ollama tinyllama (local) | CPU-only laptop — no GPU. Free, no API key, no rate limits |
+| **LLM** | Ollama qwen2.5:1.5b (local) | CPU-only laptop — no GPU. Free, no API key, no rate limits |
 | **Embeddings** | all-MiniLM-L6-v2 | CPU-safe, 80MB, 384-dim, strong semantic similarity |
 | **Vector Store** | ChromaDB (local) | Persistent SQLite backend, no separate server needed |
 | **RAG Framework** | LangChain | Single chain — 1 LLM call vs 5–10 for CrewAI multi-agent |
@@ -157,7 +157,7 @@ Assessment1_CoursePlanner/
 ```powershell
 # Download installer from: https://ollama.com/download
 # After installation, pull the model (one-time, ~700MB):
-ollama pull tinyllama
+ollama pull qwen2.5:1.5b
 ```
 
 ### Step 2 — Create virtual environment and install packages
@@ -181,7 +181,7 @@ notepad .env
 ```
 Set values in `.env`:
 ```
-OLLAMA_MODEL=tinyllama
+OLLAMA_MODEL=qwen2.5:1.5b
 SECRET_KEY=any-random-string-you-choose
 ```
 
@@ -485,7 +485,7 @@ Results are saved to `evaluation/results/`:
 ### Current Limitations
 | Limitation | Impact | Root Cause |
 |---|---|---|
-| tinyllama (1.1B) weak reasoning | 2/10 prereq checks failed | Small model defaults to "eligible" without checking each prereq |
+|qwen2.5:1.5b weak on NOT ELIGIBLE reasoning | 2/10 prereq checks failed | Small model defaults to "eligible" without checking each prereq |
 | 84s average response time | Slow for interactive use | CPU-only inference — no GPU |
 | Citation format inconsistent | Occasional placeholders | Prompt injection helps but small model still sometimes copies template |
 | General mode has MIT-only data | Irrelevant for non-MIT curricula | Scraper only covers MIT OCW |
